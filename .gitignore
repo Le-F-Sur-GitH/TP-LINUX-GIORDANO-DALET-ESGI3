@@ -1,0 +1,20 @@
+# --- SÉCURITÉ (A NE JAMAIS COMMITER) ---
+.env
+*.pem
+*.key
+id_ed25519
+id_ed25519.pub
+
+# --- DONNÉES VOLUMINEUSES ---
+db_data/
+nextcloud_data/
+openwebui_data/
+chroma_data/
+ollama/models/
+ollama/data/
+
+# --- PYTHON / SYSTÈME ---
+__pycache__/
+*.pyc
+venv/
+.DS_Store

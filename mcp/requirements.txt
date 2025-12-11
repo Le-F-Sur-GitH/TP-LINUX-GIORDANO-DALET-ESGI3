@@ -1,0 +1,9 @@
+fastmcp
+uvicorn
+webdavclient3
+chromadb
+langchain-community
+langchain-text-splitters
+requests
+pypdf
+sentence-transformers
